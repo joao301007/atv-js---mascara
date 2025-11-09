@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="">
+        <label for="nome">Nome</label>
+        <input type="text" name="nome" id="nome" placeholder="Nome Completo" maxlength="200">
+        <label for="endereco">Endereço</label>
+        <input type="text" name="endereco" id="nome" placeholder="Endereço" maxlength="300" >
+        <label>CEP</label>
+        <input type="text" id="cep" placeholder="xx.xxx-xxx" oninput=mascara_cep() maxlength="10">
+        <label for="cpf">CPF</label>
+        <input type="text" name="cpf" id="cpf" placeholder="xxx.xxx.xxx-xx" oninput= mascara_cpf() maxlength="14"> 
+        <label for="telefone">TEL</label>
+        <input type="text" name="telefone" id="telefone" placeholder="(xx) x xxxx-xxxx" oninput= mascara_telefone() maxlength="14"> 
+        <label for="cnpj">CNPJ</label>
+        <input id="cnpj" onkeyup="document.getElementById('validation').innerHTML = validaCNPJ(this.value)">
+        <label for="codigo">Código</label>
+        <input type="text" name="codigo" id="codigo" placeholder="xx_xx//xxx-xxx.9.xxx" oninput= mascara_codigo() maxlength="20"> 
+    </form>
+    <script src="java.js"></script>
+    
+</body>
+</html>
